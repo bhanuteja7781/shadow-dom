@@ -239,10 +239,3 @@ This project is provided for educational and debugging purposes.
 
 ---
 
-## Author
-
-**P N V Hari Surya Prakash Reddy**
-
-B.Tech Computer Science & Engineering
-
-Lovely Professional University
